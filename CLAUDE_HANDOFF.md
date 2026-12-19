@@ -32,3 +32,7 @@ For new entries include stable ID, date, patch, priority, evidence status, page/
 **W2 â€¢ 2026-12-18 â€¢ DOCUMENTED â€¢ wiki source revision 9b018d227e8f3c125675d34e3a93de8ae59cd053**
 
 The public wiki source remains structured around `data/items.json`, `wiki.js`, `data/updates.js` and static HTML/CSS. The current `data/items.json` still contains 202 items. The latest source commit adds Dragon's Breath as Tier X to rebirth odds. No wiki edit is proposed from this refresh; verify the live deployment separately because the available web reader could not load the GitHub Pages URL.
+
+### T03 — Replacement preview | High | Pending review
+
+2026-12-19, patch unknown, layout planner. [P01-T03](SESSION_LOG.md#p01-t03) and [player confirmation](ANDREW_ANSWERS.md): placing Selectives over Basics sold the Basics during onboarding (OWNER_CONFIRMED). Show displaced items, disposition, price and sale proceeds before applying an edit. Net cash cost = purchase price minus proceeds. Leave net cost unknown if proceeds are unknown. Never add sold units to inventory. Check a replacement preview with production paused if permitted. Free-roam behavior and other item types remain unknown.

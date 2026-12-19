@@ -34,3 +34,11 @@ Migration update - Rebuilt AGENTS.md as a 28-section working edition. No gamepla
 - Conveyors category, first Conveyor, placement prompt. Tooltip size (2, 2), speed 12. Q back, R rotate, Z undo, X redo. A blue guide spanned a gap.
 - Next inventory prompt: belt connected, two opposing machines and paired +$75 labels at the red pad. HUD $300 and $150/sec, later $1.5K and $150/sec. Ore counts included 4/50 and 6/50. No controlled timing or item ID inspection.
 - OWNER_CONFIRMED: two Coal Droppers feed one Basic Furnace. CALCULATED from W1: 2 × $75 × 1/s × 1 = $150/sec at full delivery, matching the HUD. Keep separate from F01 single Stone forecast.
+
+## P01-T02
+
+2026-12-19 Pacific, same tutorial, unknown patch. OBSERVED: first Upgraders entry Basic Upgrader, (4, 2), +$10, speed 12, $100 displayed placement price. At the prompt to place another, HUD read $170/sec. After the second, paired +$95 and $190/sec appeared. One-stage $85 is inferred. Both advance forecasts 2 × (75 + 10n) matched HUD (absolute error 0, 0% for n=1,2). No timed cash test or proof of unlimited stacking. Nominal marginal payback $100 / ($20/sec) = 5 s excluding downtime.
+
+## P01-T03
+
+2026-12-19 Pacific, same tutorial. Selective Upgrader tooltip (2, 2), speed 12, +$100, $0–$1K, shop $1.25K. Next observed paired +$275, HUD $550/sec. Placement actions between snapshots. One-Selective forecasts $390/s (retain both Basics) and $370/s (retain one) missed by +$160/s (29.1%) and +$180/s (32.7%) respectively. HYPOTHESIS after seeing result: two active Selectives and no Basic bonus give 2 × (75 + 200) = 550. Confirm counts and inventory changes.
