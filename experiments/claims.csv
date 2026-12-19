@@ -1,1 +1,2 @@
 run_id,claim_id,subject,property,value,unit,display,source,revision,patch,date,evidence,status,supersedes
+P01-T01,P01-C01,tutorial,ore_capacity,50,ore,2/50,HUD,,,2026-12-19,SESSION_LOG.md#p01-t01,OBSERVED,

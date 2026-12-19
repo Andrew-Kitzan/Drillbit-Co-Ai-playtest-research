@@ -25,3 +25,12 @@ Migration update - Rebuilt AGENTS.md as a 28-section working edition. No gamepla
 
 - Fetched main and confirmed M5. Offline catalog and model checks passed again. No field observations collected.
 - [Roblox Terms of Use, section 9.2(4)](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use) restrict service access connected with AI use. Keep direct AI control and live observation paused. Use human-reported measurements for offline calculations. P01 remains pending.
+
+## P01-T01
+
+2026-12-19 Pacific, unknown patch, Life 1. Player controlled all inputs. OBSERVED from intermittent window views. No raw images published. Only the first visible state is known.
+
+- Inventory (E) prompt: $0, 0c, $0/sec. Ore 2/50, then 4/50, then 2/50. Cause of loss unknown.
+- Conveyors category, first Conveyor, placement prompt. Tooltip size (2, 2), speed 12. Q back, R rotate, Z undo, X redo. A blue guide spanned a gap.
+- Next inventory prompt: belt connected, two opposing machines and paired +$75 labels at the red pad. HUD $300 and $150/sec, later $1.5K and $150/sec. Ore counts included 4/50 and 6/50. No controlled timing or item ID inspection.
+- OWNER_CONFIRMED: two Coal Droppers feed one Basic Furnace. CALCULATED from W1: 2 × $75 × 1/s × 1 = $150/sec at full delivery, matching the HUD. Keep separate from F01 single Stone forecast.

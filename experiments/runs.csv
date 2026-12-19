@@ -1,1 +1,2 @@
 run_id,date,patch,life,server,modifiers,objective,hypothesis,variant,control,procedure,target,forecast,actual,failures,evidence,confidence,relevance,next,status
+P01-T01,2026-12-19,,1,,,Capture earliest HUD,Ore count can change before the first sale,Tutorial,,Sample HUD before connecting route,First visible prompt,,2/50 then 4/50 then 2/50 with $0 and 0c and $0/sec,,SESSION_LOG.md#p01-t01,Single session,Starting capacity,Repeat at free roam,OBSERVED
