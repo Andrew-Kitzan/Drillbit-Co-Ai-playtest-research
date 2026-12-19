@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "status": "HYPOTHESIS",
+  "synthetic": true,
+  "plotTiles": [8, 8],
+  "oreCap": null,
+  "inventory": {"stone-dropper": 1, "basic-furnace": 1},
+  "instances": [
+    {"key":"a","id":"stone-dropper","x":2,"z":1,"yStuds":0,"yaw":0},
+    {"key":"b","id":"basic-furnace","x":2,"z":3,"yStuds":0,"yaw":0}
+  ],
+  "edges": [{"from":"a","to":"b","oreSize":"1","passage":null,"trigger":null,"delivery":null}]
+}

@@ -1,0 +1,23 @@
+DRILLBIT & CO. | WINDOWS LAPTOP CHECKLIST
+Phase 0 • No gameplay until Andrew starts the laptop phase
+
+1. Prepare the laptop
+[ ] Plug in power, ensure ventilation and a stable connection, finish Windows and graphics updates and reboot.
+[ ] Use a separate Windows profile if practical. Close private apps and hide notifications. Keep normal security protections enabled.
+[ ] Choose stable display scaling, resolution and graphics settings. Note them for trials. Keep power available during supervised sessions.
+[ ] Install the official Roblox client. Andrew handles login and verification on the fresh research account. Leave Drillbit unopened until the first measurement session. Never send passwords or codes.
+
+2. Prepare the workspace
+[ ] Set up the intended local Codex or ChatGPT environment. Confirm that the specific session can see and operate a harmless test window with your permission. This chat has no confirmed control of the laptop.
+[ ] Check current Roblox rules and game-specific guidance before computer-controlled play. If support or permission is uncertain, Andrew operates the game and supplies cropped captures or measurements.
+[ ] Install Git for Windows and Python 3.11 or newer for local checks. Verify git --version and py -3 --version. No extra Python packages required.
+[ ] Authenticate GitHub locally. Grant research write access and keep wiki access read-only. Use a public-safe Git author email. Do not place credentials in Git.
+[ ] Clone https://github.com/Andrew-Kitzan/Drillbit-Co-Ai-playtest-research and open that folder. Verify git remote -v, git status and branch main. Check for newer work before merging the ZIP. The assistant can handle transfer when connected.
+[ ] Confirm AGENTS.md and CURRENT_STATE.md at the research root. Run py -3 simulations/check.py and expect PASS.
+[ ] Create a private folder outside Git for recordings. Test a cropped screenshot and readable HUD text. Record elapsed time with a stopwatch or timestamped video.
+[ ] Enable project notifications if desired. Check paid credit auto-use is off before unattended work. Confirm whether automatic resumption is supported. Otherwise send “Resume from CURRENT_STATE.md” after limits reset.
+
+3. Before the first field session
+[ ] Confirm fresh-account cash budget, allowed purchases, crafts and rebirths. No Robux, rare consumption, saved-layout overwrite or main-account access by default.
+[ ] Confirm which server and bonuses apply. Identify the stop signal and how to take back control. Stay available for initial calibration.
+[ ] Explicitly start the laptop phase. First capture untouched plot edges, Life, HUD ore cap and both upgrade offers. No expansion until captured. Pause if onboarding forces a purchase.

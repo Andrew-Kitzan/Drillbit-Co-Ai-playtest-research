@@ -1,0 +1,17 @@
+output,crystals,ingredients
+plasma-reducer,400,3:plasma-upgrader
+plasmacrystal-dropper,600,2:plasma-upgrader 2:firecrystal-dropper
+plas-diamond-refiner,1400,3:plasma-upgrader 3:diamond-refiner
+prismakunzite-dropper,2000,3:prismatic-enhancer 3:kunzite-dropper
+hot-rod,2200,7:high-throttle
+fallout-enhancer,3200,4:toxic-wasteland 3:prismatic-enhancer
+vipers-pit,4300,5:venomous-fang
+necrocrystal-dropper,4800,3:necrotite-dropper 3:firecrystal-dropper
+recyclable-refiner,5300,4:renewable-refiner
+crimsonsteel-causeway,5800,3:crimsonsteel-archway
+diamondgate-archway,6700,3:diamond-refiner 3:crimsonsteel-archway
+enchanted-falls,6900,3:mystical-falls 3:enchanted-glade
+painite-goliath,8700,5:painite-dropper
+plasma-turbine,10000,3:plasma-upgrader 3:aerosol-dropper
+netrozite-dropper,15000,4:prismakunzite-dropper 4:necrocrystal-dropper 4:painite-goliath
+plasma-overdrive,25000,25:electric-overdrive 20:plasma-upgrader 7:alien-invasion

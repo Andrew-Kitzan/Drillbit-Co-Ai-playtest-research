@@ -1,0 +1,22 @@
+# 2026-12-18 Pacific - Phase 0
+
+- W1 - [wiki revision](https://github.com/Andrew-Kitzan/Drillbit-Co-Wiki/tree/9b018d227e8f3c125675d34e3a93de8ae59cd053). Reviewed rendered GitHub data/items.json, wiki.js and root README, plus the [live wiki](https://andrew-kitzan.github.io/Drillbit-Co-Wiki/) update history, Crafting, MPA, Rebirth and Crates. Latest visible game notes v2.1.1. Live site deployment SHA not independently established. Price model labeled v2.1.0. Wiki source is documentation, not server code.
+- R1 - [research main](https://github.com/Andrew-Kitzan/Drillbit-Co-Ai-playtest-research/tree/ad5ac81f1763b7169dd357eddae56097136b260b). One commit with only README.md and its title. No existing checkpoint to merge at inspection.
+- G1 - [Roblox listing](https://www.roblox.com/games/119296091834097/Drillbit-and-Co). Confirms land and ore capacity as progression levers. Listing mentions a Cell Furnace benefit while W1 v2.0.0 describes removal of Cell Furnaces. Exclude from default options pending current entitlement evidence.
+- Recovered opening from supplied truncated text and procedures from prior saved instructions. No exact 28-section source available. Reviewed prior topic summaries for gaps.
+- Transcribed numerical fields, recipe graph and Life pool. Fixed transcription differences before packaging. The independent source checksum uses 32-bit rolling h = 31h + character code over pipe-joined field values within each type, null as empty. Covers IDs, sizes and nine stats by type. Batch exceptions checked separately. Recipe and roll rows checked for references, with sample arithmetic. Recheck raw values before making purchase decisions.
+
+Results are DOCUMENTED or CALCULATED. Zero observed trials. No remote changes.
+
+Migration update - Rebuilt AGENTS.md as a 28-section working edition. No gameplay authorization.
+
+# 2026-12-18 Pacific - Official migration
+
+- M1 - Inspected the existing workspace. It contained an empty local Git repository on main with no commits or remote and no project files beyond .git. Added origin for Andrew-Kitzan/Drillbit-Co-Ai-playtest-research and fetched main without changing the remote.
+- M2 - Checked out origin/main at ad5ac81f1763b7169dd357eddae56097136b260b, preserving its initial README commit. Merged all 30 files from C:\Users\andre\Downloads\Drillbit-Ready.zip. Archive SHA-256 matched c49100f05d506c73f4c20df5e3fe33d28a2159d1899e98e89f42bbd154547121.
+- M3 - Read all operating instructions and research files. AGENTS.md contains 28 numbered sections. No gameplay, Roblox launch, wiki checkout, wiki edit or account action was performed.
+- M4 - Ran python simulations/check.py: PASS, including 55 source-column checks, 202 items, 16 recipes, 30 rolls, and model assertions. Ran python simulations/model.py successfully; outputs include Netrozite from scratch at 77,000 crystals and the documented odds, price and efficiency forecasts.
+- M5 - Current migration changes are local and pending review, commit, push and remote-SHA verification. Statuses remain DOCUMENTED or CALCULATED; no result is VERIFIED from gameplay.
+
+- W2 - Read-only refresh of the current public sources. Wiki repository main is still at revision 9b018d227e8f3c125675d34e3a93de8ae59cd053, with the latest commit adding Dragon's Breath as Tier X to rebirth odds. Current data/items.json contains 202 items. Source structure still uses data/items.json, wiki.js, data/updates.js and static HTML/CSS; no wiki checkout or edits were made. The live GitHub Pages URL was not readable through the available web reader, so deployment state remains unverified.
+- G2 - Read-only Roblox listing review: the game is described as a sandbox tycoon where cash buys better buildings, land and ore capacity, with mobile, PC and console support. The listing currently says there are no running experiences and lists Hard Hat Dropper, Builder's Club Upgrader and Hoarded Treasure Upgrader benefits. Treat listing claims as DOCUMENTED, not gameplay-verified.
